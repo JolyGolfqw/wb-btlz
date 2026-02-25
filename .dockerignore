@@ -1,0 +1,5 @@
+.dockerignore
+.vscode
+.sql
+.idea
+dist
